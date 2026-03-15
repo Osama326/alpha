@@ -8,7 +8,7 @@ app.use(express.json());
 
 const PORT = 5000;
 
-const API_KEY = "AIzaSyCkimbQDbFMEu8trbx6SkRrLtIB9_g14Es";
+const API_KEY = "Your_API_KEY";
 
 
 app.post("/chat", async (req, res) => {
